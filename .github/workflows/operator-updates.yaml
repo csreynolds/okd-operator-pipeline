@@ -31,6 +31,7 @@ jobs:
           - network-observability
           - nmstate
           - node-feature-discovery
+          - nvidia-gpu-operator
           - oadp
           - pf-status-relay
           - ptp

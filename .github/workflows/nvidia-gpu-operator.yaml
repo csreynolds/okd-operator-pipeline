@@ -1,0 +1,17 @@
+on:
+  push:
+    branches:
+      - "main"
+    paths:
+      - 'nvidia-gpu-operator/**'
+  workflow_dispatch: # Allow manual trigger
+
+name: Deploy NVIDIA GPU Operator
+
+jobs:
+  deploy:
+    name: Deploy NVIDIA GPU Operator
+    uses: ./.github/workflows/operator-deploy.yaml
+    with:
+      operator: nvidia-gpu-operator
+    secrets: inherit
